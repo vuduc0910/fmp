@@ -7,6 +7,7 @@ export function NewsletterSection() {
     <Box
       bg="rgba(17, 76, 56, 0.95)"
       py={80}
+      px={40}
       style={{
         display: "flex",
         alignItems: "center",

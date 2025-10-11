@@ -507,7 +507,7 @@ export function Footer() {
   return (
     <Box bg="#114c38" w="100%">
       {/* Main Content */}
-      <Box maw={1600} mx="auto">
+      <Box maw={1600} mx="auto" px={40}>
         <Flex w={"100%"} justify="space-between" align="flex-start">
           {/* Contact Numbers */}
           <ContactSection />
