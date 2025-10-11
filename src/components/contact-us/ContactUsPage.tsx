@@ -2,7 +2,7 @@
 
 import { Box, Stack } from "@mantine/core";
 import { HeroBanner } from "./HeroBanner";
-import { Breadcrumb } from "./Breadcrumb";
+import { Breadcrumb } from "@/components/Breadcrumb";
 import { FMPLocationsSection } from "./FMPLocationsSection";
 import { ContactFormSection } from "./ContactFormSection";
 

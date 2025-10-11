@@ -29,7 +29,7 @@ export function Breadcrumb({ items }: BreadcrumbProps) {
       w="100%"
       style={{ borderBottom: "1px solid rgba(17, 76, 56, 0.2)" }}
     >
-      <Flex gap={8} align="center" maw={1600} mx="auto" px={160} py={20}>
+      <Flex gap={8} align="center" maw={1600} mx="auto" py={20}>
         {items.map((item, index) => (
           <Flex key={index} gap={8} align="center">
             {item.href ? (
