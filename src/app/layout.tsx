@@ -3,6 +3,7 @@ import { Alexandria } from "next/font/google";
 import "@mantine/core/styles.css";
 import "@mantine/dates/styles.css";
 import "@mantine/dropzone/styles.css";
+import "@mantine/carousel/styles.css";
 import "./globals.css";
 import { ColorSchemeScript } from "@mantine/core";
 import { Provider } from "./provider";
