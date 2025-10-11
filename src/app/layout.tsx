@@ -4,6 +4,10 @@ import "@mantine/core/styles.css";
 import "@mantine/dates/styles.css";
 import "@mantine/dropzone/styles.css";
 import "./globals.css";
+import { ColorSchemeScript } from "@mantine/core";
+import { Provider } from "./provider";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
 
 const alexandriaSans = Alexandria({
   variable: "--font-alexandria-sans",
@@ -27,10 +31,17 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <ColorSchemeScript />
+      </head>
       <body
-        className={`${alexandriaSans.variable} ${alexandriaMono.variable} antialiased`}
+        className={`${alexandriaSans.variable} ${alexandriaMono.variable} antialiased font-sans  bg-white min-h-screen`}
       >
-        {children}
+        <Provider>
+          <Header />
+          {children}
+          <Footer />
+        </Provider>
       </body>
     </html>
   );
