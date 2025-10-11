@@ -7,6 +7,8 @@ import {
   SpecialtiesSection,
   ProceduresSection,
   DoctorsSection,
+  MedicalDirectorSection,
+  AppointmentSection,
 } from ".";
 import { NewsletterSection } from "../blog/NewsletterSection";
 
@@ -24,6 +26,8 @@ export function LocationDetailPage() {
       <SpecialtiesSection />
       <ProceduresSection />
       <DoctorsSection />
+      <MedicalDirectorSection />
+      <AppointmentSection />
       <NewsletterSection />
     </Stack>
   );
