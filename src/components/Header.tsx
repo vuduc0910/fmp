@@ -1,8 +1,9 @@
 'use client";';
 
-import { ActionIcon, Container, Flex, Group, Select } from "@mantine/core";
+import { ActionIcon, Box, Container, Flex, Group, Select } from "@mantine/core";
 import { LogoHeader } from "./icon/LogoHeader";
 import { IconSearch, IconChevronDown } from "@tabler/icons-react";
+import Link from "next/link";
 
 export function Header() {
   return (
@@ -16,7 +17,9 @@ export function Header() {
           justifyContent: "space-between",
         }}
       >
-        <LogoHeader />
+        <Box component={Link} href="/" style={{ textDecoration: "none" }}>
+          <LogoHeader />
+        </Box>
         <Flex align="center" gap={30}>
           <ActionIcon variant="white" radius="xl" c={"#114c38"}>
             <IconSearch size={16} />

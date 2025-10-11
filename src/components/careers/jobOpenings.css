@@ -1,0 +1,30 @@
+@keyframes slideIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.job-item-new {
+    animation: slideIn 0.5s ease-out;
+}
+
+.load-more-btn {
+    transition: all 0.3s ease;
+}
+
+.load-more-btn:hover {
+    background-color: #114c38;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(17, 76, 56, 0.2);
+}
+
+.load-more-btn:hover svg {
+    color: white;
+}
