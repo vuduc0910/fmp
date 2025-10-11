@@ -1,0 +1,25 @@
+.breadcrumb-link {
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+}
+
+.breadcrumb-link::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #23996f;
+    transition: width 0.3s ease;
+}
+
+.breadcrumb-link:hover {
+    color: #23996f;
+    transform: translateX(2px);
+}
+
+.breadcrumb-link:hover::after {
+    width: 100%;
+}
