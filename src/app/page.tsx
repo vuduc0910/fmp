@@ -1,7 +1,5 @@
-import { Header } from "@/components/Header";
-import { Footer } from "@/components/Footer";
-import Image from "next/image";
+import HomePage from "@/components/home/Homepage";
 
 export default function Home() {
-  return <div className="font-sans bg-white min-h-screen"></div>;
+  return <HomePage />;
 }

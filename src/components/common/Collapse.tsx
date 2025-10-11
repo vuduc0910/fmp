@@ -8,12 +8,18 @@ interface CollapseProps {
   title: string;
   content: string;
   defaultOpen?: boolean;
+  titleSize?: number | string;
+  contentSize?: number | string;
+  hideBorder?: boolean;
 }
 
 export function Collapse({
   title,
   content,
   defaultOpen = false,
+  titleSize = "24px",
+  contentSize = "20px",
+  hideBorder = false,
 }: CollapseProps) {
   const [isOpen, setIsOpen] = useState(defaultOpen);
 
@@ -21,7 +27,7 @@ export function Collapse({
     <Box
       w="100%"
       style={{
-        borderBottom: "1px solid #373737",
+        borderBottom: hideBorder ? "none" : "1px solid #373737",
         cursor: "pointer",
       }}
       onClick={() => setIsOpen(!isOpen)}
@@ -46,7 +52,7 @@ export function Collapse({
           <Text
             ff="var(--font-alexandria-sans)"
             fw={500}
-            fz="24px"
+            fz={titleSize}
             lh={1.4}
             c="#373737"
           >
@@ -57,7 +63,7 @@ export function Collapse({
             <Text
               ff="var(--font-alexandria-sans)"
               fw={300}
-              fz="20px"
+              fz={contentSize}
               lh={1.5}
               c="#373737"
             >

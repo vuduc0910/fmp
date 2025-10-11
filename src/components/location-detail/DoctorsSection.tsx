@@ -156,6 +156,9 @@ export function DoctorsSection() {
                     border: "1px solid #585858",
                     borderRadius: 0,
                   },
+                  option: {
+                    color: "black",
+                  },
                 }}
                 value={selectedSpecialty}
                 onChange={setSelectedSpecialty}
