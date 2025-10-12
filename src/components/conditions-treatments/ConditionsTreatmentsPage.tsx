@@ -2,7 +2,6 @@
 
 import { Stack } from "@mantine/core";
 import { Breadcrumb } from "../Breadcrumb";
-import { ChatWidget } from "../ChatWidget";
 import { HeroBanner } from "./HeroBanner";
 import { SearchSection } from "./SearchSection";
 import { TopConditionsSection } from "./TopConditionsSection";

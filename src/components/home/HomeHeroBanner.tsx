@@ -104,7 +104,7 @@ export function HomeHeroBanner() {
                 height: 60,
                 borderRadius: 60,
 
-                "&[data-inactive]": {
+                "&[datainactive]": {
                   opacity: 0,
                   cursor: "default",
                 },
