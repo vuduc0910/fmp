@@ -1,0 +1,9 @@
+export { default as NewsfeedPage } from "./NewsfeedPage";
+export { default as TitleSection } from "./TitleSection";
+export { default as AnnouncementBoardSection } from "./AnnouncementBoardSection";
+export { default as MedicalAlertsSection } from "./MedicalAlertsSection";
+export { default as EventsActivitiesSection } from "./EventsActivitiesSection";
+export { default as PressSection } from "./PressSection";
+export { default as MediaSection } from "./MediaSection";
+export { default as CovidSection } from "./CovidSection";
+export { default as OperatingHoursSection } from "./OperatingHoursSection";

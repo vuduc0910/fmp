@@ -106,7 +106,7 @@ export function FMPLocationsSection() {
                 },
               ]}
               ctaLabel="More information"
-              ctaHref="#"
+              ctaHref="/locations/1"
             />
 
             <LocationBox
@@ -134,7 +134,7 @@ export function FMPLocationsSection() {
               ]}
               showEmergency247
               ctaLabel="More information"
-              ctaHref="#"
+              ctaHref="/locations/1"
             />
 
             <LocationBox
@@ -162,7 +162,7 @@ export function FMPLocationsSection() {
                 { number: "0913917303" },
               ]}
               ctaLabel="More information"
-              ctaHref="#"
+              ctaHref="/locations/1"
             />
           </Flex>
         </Stack>

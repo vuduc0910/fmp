@@ -9,28 +9,28 @@ const services = [
     icon: "/svgs/patient_support/appointment.svg",
     title: "APPOINTMENTS",
     description: "Make your next appointment here",
-    href: "/appointment",
+    href: "/patient-services/appointments",
   },
   {
     id: "insurance",
     icon: "/svgs/patient_support/insurance.svg",
     title: "INSURANCE",
     description: "See our list of insurance partners",
-    href: "/insurance",
+    href: "/patient-services/insurance",
   },
   {
     id: "pharmacy",
     icon: "/svgs/patient_support/pharmacy.svg",
     title: "PHARMACY",
     description: "Get answers about prescription",
-    href: "/pharmacy",
+    href: "/patient-services/pharmacy",
   },
   {
     id: "help",
     icon: "/svgs/patient_support/help.svg",
     title: "GENERAL HELP",
     description: "Get help from one of our assistants",
-    href: "/contact-us",
+    href: "/patient-services/help",
   },
 ];
 

@@ -81,6 +81,11 @@
 }
 
 /* Community Item Hover Animation */
+.community-item-link {
+  text-decoration: none;
+  display: inline-block;
+}
+
 .community-item {
   transition: all 0.3s ease;
   cursor: pointer;

@@ -9,14 +9,11 @@ import {
   Text,
   TextInput,
   Select,
-  ActionIcon,
   SimpleGrid,
 } from "@mantine/core";
 import {
   IconSearch,
   IconArrowUpRight,
-  IconChevronLeft,
-  IconChevronRight,
   IconChevronDown,
 } from "@tabler/icons-react";
 import Image from "next/image";
@@ -274,7 +271,7 @@ export function DoctorsSection() {
                       <Stack gap={10}>
                         <Box
                           component={Link}
-                          href={`/doctor/${doctor.id}`}
+                          href={`/doctors/${doctor.id}`}
                           style={{ textDecoration: "none" }}
                         >
                           <Text
@@ -318,6 +315,8 @@ export function DoctorsSection() {
               <Button
                 h={54}
                 px={20}
+                component={Link}
+                href="/doctors"
                 variant="outline"
                 style={{
                   border: "1px solid #f68d2b",

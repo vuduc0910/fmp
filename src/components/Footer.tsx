@@ -30,6 +30,8 @@ interface CommunityItem {
   icon: string;
   label: string;
   href: string;
+  width: number;
+  height: number;
 }
 
 interface FooterLink {
@@ -39,12 +41,12 @@ interface FooterLink {
 
 const FooterBottom = () => {
   const footerLinks: FooterLink[] = [
-    { label: "Privacy Policy", href: "/privacy" },
-    { label: "Terms & Conditions", href: "/terms" },
+    { label: "Privacy Policy", href: "/privacy-policy" },
+    { label: "Terms & Conditions", href: "/terms-and-conditions" },
     { label: "Newsfeed", href: "/newsfeed" },
     { label: "Download", href: "/download" },
     { label: "Disclaimer", href: "/disclaimer" },
-    { label: "Sitemap", href: "/sitemap" },
+    // { label: "Sitemap", href: "/sitemap" },
   ];
 
   return (
@@ -258,7 +260,7 @@ const ContactSection = () => {
 const MenuSection = () => {
   const menuItems: { column1: MenuItem[]; column2: MenuItem[] } = {
     column1: [
-      { label: "ABOUT US", href: "/about" },
+      { label: "ABOUT US", href: "/about-us" },
       { label: "OUR DOCTORS", href: "/doctors" },
       { label: "CLINICAL SERVICES", href: "/clinical-services" },
       { label: "PATIENT SERVICES", href: "/patient-services" },
@@ -267,9 +269,40 @@ const MenuSection = () => {
       { label: "CONDITIONS & TREATMENTS", href: "/conditions-treatments" },
       { label: "MEMBERSHIP", href: "/membership" },
       { label: "BLOG", href: "/blog" },
-      { label: "CONTACT US", href: "/contact" },
+      { label: "CONTACT US", href: "/contact-us" },
     ],
   };
+
+  const communityItems: CommunityItem[] = [
+    {
+      icon: img,
+      label: "Supporting Community",
+      href: "/supporting-community",
+      width: 54,
+      height: 54,
+    },
+    {
+      icon: img1,
+      label: "Medical Health\nTalks & Courses",
+      href: "/talks-courses",
+      width: 54,
+      height: 54,
+    },
+    {
+      icon: img2,
+      label: "Medical Stations",
+      href: "/medical-station",
+      width: 64,
+      height: 54,
+    },
+    {
+      icon: img3,
+      label: "Careers at FMP Group",
+      href: "/careers",
+      width: 50,
+      height: 54,
+    },
+  ];
 
   return (
     <Stack gap={80} py={60}>
@@ -330,7 +363,6 @@ const MenuSection = () => {
         </Flex>
       </Stack>
 
-      {/* FMP Community */}
       <Stack gap={20}>
         <Text
           size="30px"
@@ -341,116 +373,43 @@ const MenuSection = () => {
         >
           FMP Community
         </Text>
-        <Flex gap={20}>
-          <Flex gap={20}>
-            <Stack
-              gap={10}
-              w={120}
-              h={112}
-              align="center"
-              justify="center"
-              className="community-item"
+        <Flex gap={20} wrap="wrap">
+          {communityItems.map((item, index) => (
+            <Link
+              key={index}
+              href={item.href}
+              style={{ textDecoration: "none" }}
+              className="community-item-link"
             >
-              <Box w={54} h={54}>
-                <img
-                  alt="Supporting Community"
-                  src={img}
-                  style={{ width: "100%", height: "100%" }}
-                />
-              </Box>
-              <Text
-                size="16px"
-                fw={300}
-                c="white"
-                lh={1.5}
-                ta="center"
-                ff="var(--font-alexandria-sans)"
+              <Stack
+                gap={10}
+                w={120}
+                h={112}
+                align="center"
+                justify="center"
+                className="community-item"
               >
-                Supporting Community
-              </Text>
-            </Stack>
-            <Stack
-              gap={10}
-              w={120}
-              align="center"
-              justify="center"
-              className="community-item"
-            >
-              <Box w={54} h={54}>
-                <img
-                  alt="Medical Health Talks"
-                  src={img1}
-                  style={{ width: "100%", height: "100%" }}
-                />
-              </Box>
-              <Text
-                size="16px"
-                fw={300}
-                c="white"
-                lh={1.5}
-                ta="center"
-                ff="var(--font-alexandria-sans)"
-              >
-                Medical Health
-                <br />
-                Talks & Courses
-              </Text>
-            </Stack>
-          </Flex>
-          <Flex gap={20}>
-            <Stack
-              gap={10}
-              w={120}
-              h={112}
-              align="center"
-              justify="center"
-              className="community-item"
-            >
-              <Box w={64} h={54}>
-                <img
-                  alt="Medical Stations"
-                  src={img2}
-                  style={{ width: "100%", height: "100%" }}
-                />
-              </Box>
-              <Text
-                size="16px"
-                fw={300}
-                c="white"
-                lh={1.5}
-                ta="center"
-                ff="var(--font-alexandria-sans)"
-              >
-                Medical Stations
-              </Text>
-            </Stack>
-            <Stack
-              gap={10}
-              w={120}
-              h={112}
-              align="center"
-              justify="center"
-              className="community-item"
-            >
-              <Box w={50} h={54}>
-                <img
-                  alt="Careers at FMP Group"
-                  src={img3}
-                  style={{ width: "100%", height: "100%" }}
-                />
-              </Box>
-              <Text
-                size="16px"
-                fw={300}
-                c="white"
-                lh={1.5}
-                ta="center"
-                ff="var(--font-alexandria-sans)"
-              >
-                Careers at FMP Group
-              </Text>
-            </Stack>
-          </Flex>
+                <Box w={item.width} h={item.height}>
+                  <img
+                    alt={item.label}
+                    src={item.icon}
+                    style={{ width: "100%", height: "100%" }}
+                  />
+                </Box>
+                <Text
+                  size="16px"
+                  fw={300}
+                  c="white"
+                  lh={1.5}
+                  ta="center"
+                  ff="var(--font-alexandria-sans)"
+                  style={{ whiteSpace: "pre-line" }}
+                >
+                  {item.label}
+                </Text>
+              </Stack>
+            </Link>
+          ))}
         </Flex>
       </Stack>
     </Stack>
@@ -460,7 +419,6 @@ const MenuSection = () => {
 const EmergencySection = () => {
   return (
     <Stack py={60} align="center" justify="space-between" h="100%">
-      {/* Emergency Call Center */}
       <Stack gap={15} align="center">
         <Text
           ta="center"
@@ -506,38 +464,30 @@ const EmergencySection = () => {
 export function Footer() {
   return (
     <Box bg="#114c38" w="100%">
-      {/* Main Content */}
       <Box maw={1600} mx="auto" px={40}>
         <Flex w={"100%"} justify="space-between" align="flex-start">
-          {/* Contact Numbers */}
           <ContactSection />
 
-          {/* Vertical Divider */}
           <Divider
             orientation="vertical"
             color="rgba(255, 255, 255, 0.2)"
             style={{ alignSelf: "stretch" }}
           />
 
-          {/* Menu and Community */}
           <MenuSection />
 
-          {/* Vertical Divider */}
           <Divider
             orientation="vertical"
             color="rgba(255, 255, 255, 0.2)"
             style={{ alignSelf: "stretch" }}
           />
 
-          {/* Emergency Call Center */}
           <EmergencySection />
         </Flex>
       </Box>
 
-      {/* Horizontal Divider */}
       <Divider color="rgba(255, 255, 255, 0.2)" size={1} />
 
-      {/* Footer Bottom */}
       <FooterBottom />
 
       <Divider color="rgba(255, 255, 255, 0.2)" size={1} />

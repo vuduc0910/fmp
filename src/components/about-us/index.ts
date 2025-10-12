@@ -1,0 +1,10 @@
+export { HeroBanner } from "./HeroBanner";
+export { WelcomeSection } from "./WelcomeSection";
+export { AboutIntroSection } from "./AboutIntroSection";
+export { TimelineSection } from "./TimelineSection";
+export { QuoteSection } from "./QuoteSection";
+export { AboutPhilosophySection } from "./AboutPhilosophySection";
+export { AboutValuesSection } from "./AboutValuesSection";
+export { AboutCredentialsSection } from "./AboutCredentialsSection";
+export { AboutManagementTeamSection } from "./AboutManagementTeamSection";
+export { AboutUsPage } from "./AboutUsPage";
