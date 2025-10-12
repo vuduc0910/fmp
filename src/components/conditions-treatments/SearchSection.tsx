@@ -64,7 +64,11 @@ const medicalAreas = [
   },
 ];
 
-export function SearchSection() {
+interface SearchSectionProps {
+  onSearch: (keyword: string) => void;
+}
+
+export function SearchSection({ onSearch }: SearchSectionProps) {
   const [searchKeyword, setSearchKeyword] = useState("");
 
   return (
@@ -118,6 +122,7 @@ export function SearchSection() {
                   },
                 },
               }}
+              onClick={() => onSearch(searchKeyword)}
             >
               <Text
                 size="20px"
